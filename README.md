@@ -1,0 +1,2 @@
+# Signal-scanner
+Finding setups 
